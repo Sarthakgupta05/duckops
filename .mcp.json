@@ -1,0 +1,11 @@
+﻿{
+  "mcpServers": {
+    "produck": {
+      "type": "http",
+      "url": "https://agentic.tryproduck.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PRODUCK_API_KEY}"
+      }
+    }
+  }
+}

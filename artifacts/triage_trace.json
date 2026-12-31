@@ -1,0 +1,23 @@
+[
+  {
+    "step": "repo_check",
+    "provider": "github",
+    "status": "OK",
+    "route_id": "github:get:/repos/{owner}/{repo}",
+    "notes": "open_issues=0"
+  },
+  {
+    "step": "discover_companyenrich",
+    "provider": "companyenrich",
+    "status": "OK",
+    "route_id": null,
+    "notes": "4 candidate routes indexed"
+  },
+  {
+    "step": "discover_asana",
+    "provider": "asana",
+    "status": "OK",
+    "route_id": null,
+    "notes": "4 candidate routes indexed"
+  }
+]
