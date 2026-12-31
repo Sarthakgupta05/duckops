@@ -1,7 +1,7 @@
-# DuckOps Release Triage: definitely-not-a-real-org-999/nope
-**Decision:** GO
+# DuckOps Release Triage: octocat/Hello-World
+**Decision:** REVIEW_REQUIRED
 
 ## Execution Traces
-- **repo_check** (`github`): OK — open_issues=0
-- **discover_companyenrich** (`companyenrich`): OK — 4 candidate routes indexed
-- **discover_asana** (`asana`): OK — 4 candidate routes indexed
+- **repo_check** (`github`): ERROR — Produck HTTP 401 on search
+- **discover_companyenrich** (`companyenrich`): DEGRADED — Fallback active: Produck HTTP 401 on search
+- **discover_asana** (`asana`): DEGRADED — Fallback active: Produck HTTP 401 on search

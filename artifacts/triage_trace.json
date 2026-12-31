@@ -2,22 +2,22 @@
   {
     "step": "repo_check",
     "provider": "github",
-    "status": "OK",
-    "route_id": "github:get:/repos/{owner}/{repo}",
-    "notes": "open_issues=0"
+    "status": "ERROR",
+    "route_id": null,
+    "notes": "Produck HTTP 401 on search"
   },
   {
     "step": "discover_companyenrich",
     "provider": "companyenrich",
-    "status": "OK",
+    "status": "DEGRADED",
     "route_id": null,
-    "notes": "4 candidate routes indexed"
+    "notes": "Fallback active: Produck HTTP 401 on search"
   },
   {
     "step": "discover_asana",
     "provider": "asana",
-    "status": "OK",
+    "status": "DEGRADED",
     "route_id": null,
-    "notes": "4 candidate routes indexed"
+    "notes": "Fallback active: Produck HTTP 401 on search"
   }
 ]
